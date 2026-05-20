@@ -1,0 +1,4 @@
+interface:
+  display_name: "koa-case-demonstration-showcase"
+  short_description: "KOA case demo and reviewer showcase skill"
+  default_prompt: "Use $koa-case-demonstration-showcase to convert a KOA case workflow into an audit-ready reviewer-facing demonstration."

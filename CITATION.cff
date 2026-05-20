@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use KOM Skills or build related knee osteoarthritis assessment, treatment-agent, Evidence Unit GraphRAG, or specialty medical-AI workflow methods, please cite this repository."
+title: "KOM Skills: Knee Osteoarthritis Assessment and Treatment Skills"
+type: software
+authors:
+  - name: "KOM Research Team"
+repository-code: "https://github.com/Imbad0202/knee-osteoarthritis-assessment-treatment-skills"
+abstract: "KOM Skills is a domain-specific medical AI skill system for knee osteoarthritis assessment, imaging-aware risk stratification, progression forecasting, evidence-grounded treatment-agent routing, reviewer-facing case demonstration, literature learning, citation auditing, and controlled self-evolution."
+keywords:
+  - knee osteoarthritis
+  - KOA
+  - osteoarthritis
+  - medical AI
+  - clinical decision support
+  - treatment agents
+  - Evidence Unit GraphRAG
+  - multi-agent system
+  - literature learning
+  - citation audit
+  - self-evolution
+license: "CC-BY-NC-4.0"
+version: "0.1.0"
+date-released: "2026-05-20"

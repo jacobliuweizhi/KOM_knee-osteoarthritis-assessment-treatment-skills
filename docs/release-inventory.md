@@ -1,0 +1,65 @@
+# Release Inventory
+
+Generated: 2026-05-20T21:45:54
+
+## Included Files
+
+- `.github/workflows/validate.yml`
+- `.gitignore`
+- `CITATION.cff`
+- `docs/architecture.md`
+- `docs/case-demonstration-showcase.md`
+- `docs/data-assets.md`
+- `docs/demo-workflow.md`
+- `docs/evidence-and-literature-map.md`
+- `docs/github-release-checklist.md`
+- `docs/github-upload-settings.md`
+- `docs/release-inventory.md`
+- `docs/self-evolution.md`
+- `docs/skill-catalog.md`
+- `docs/top-journal-readiness.md`
+- `koa-case-demonstration-showcase/agents/openai.yaml`
+- `koa-case-demonstration-showcase/references/case-demo-quality-rubric.md`
+- `koa-case-demonstration-showcase/references/demo-page-architecture.md`
+- `koa-case-demonstration-showcase/references/evidence-unit-showcase.md`
+- `koa-case-demonstration-showcase/references/mdt-audit-and-hci.md`
+- `koa-case-demonstration-showcase/scripts/inspect_case_demo_assets.py`
+- `koa-case-demonstration-showcase/SKILL.md`
+- `koa-imaging-risk-progression/agents/openai.yaml`
+- `koa-imaging-risk-progression/references/imaging-risk-schema.md`
+- `koa-imaging-risk-progression/references/progression-evidence-map.md`
+- `koa-imaging-risk-progression/SKILL.md`
+- `koa-integrated-care-orchestrator/agents/openai.yaml`
+- `koa-integrated-care-orchestrator/references/local-assets.md`
+- `koa-integrated-care-orchestrator/SKILL.md`
+- `koa-literature-learning-research-suite/agents/openai.yaml`
+- `koa-literature-learning-research-suite/references/adaptation-from-academic-research-skills.md`
+- `koa-literature-learning-research-suite/references/citation-and-claim-integrity.md`
+- `koa-literature-learning-research-suite/references/koa-evidence-matrix-schema.md`
+- `koa-literature-learning-research-suite/references/koa-literature-learning-workflow.md`
+- `koa-literature-learning-research-suite/references/koa-reviewer-panel.md`
+- `koa-literature-learning-research-suite/scripts/create_koa_literature_matrix.py`
+- `koa-literature-learning-research-suite/SKILL.md`
+- `koa-patient-intake-assessment/agents/openai.yaml`
+- `koa-patient-intake-assessment/references/assessment-schema.md`
+- `koa-patient-intake-assessment/references/clinical-assessment-anchors.md`
+- `koa-patient-intake-assessment/references/patient-page-field-map.md`
+- `koa-patient-intake-assessment/SKILL.md`
+- `koa-self-evolution-governance/agents/openai.yaml`
+- `koa-self-evolution-governance/references/change-control.md`
+- `koa-self-evolution-governance/references/evolution-log.md`
+- `koa-self-evolution-governance/scripts/record_evolution_event.py`
+- `koa-self-evolution-governance/SKILL.md`
+- `koa-treatment-agent-system/agents/openai.yaml`
+- `koa-treatment-agent-system/references/agent-routing.md`
+- `koa-treatment-agent-system/references/database-schema.md`
+- `koa-treatment-agent-system/references/treatment-guideline-anchors.md`
+- `koa-treatment-agent-system/scripts/inspect_koa_treatment_database.py`
+- `koa-treatment-agent-system/SKILL.md`
+- `koa_skill_pack_manifest.json`
+- `KOM_Skills_Documentation.md`
+- `LICENSE`
+- `README.md`
+- `scripts/prepare_github_release.py`
+- `scripts/validate_skill_pack.py`
+- `SECURITY_AND_PRIVACY.md`

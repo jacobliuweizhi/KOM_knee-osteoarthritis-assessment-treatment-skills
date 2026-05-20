@@ -1,0 +1,4 @@
+interface:
+  display_name: "Knee OA Literature Learning Skills"
+  short_description: "KOA literature learning and paper pipeline"
+  default_prompt: "Use $koa-literature-learning-research-suite to run a KOA assessment-and-treatment literature learning workflow."
