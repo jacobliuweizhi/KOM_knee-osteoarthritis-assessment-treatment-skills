@@ -1,0 +1,4 @@
+interface:
+  display_name: "KOM Clinical Workbench Release"
+  short_description: "Validate, package, and deploy the KOM workbench."
+  default_prompt: "Use $kom-clinical-workbench-release to continue, validate, package, or web-deploy the KOM knee osteoarthritis workbench."
